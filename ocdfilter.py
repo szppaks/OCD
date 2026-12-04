@@ -101,8 +101,6 @@ def obfilter(ppoints,cubesize,ocnum,ncnum,verbose=False):
         print('Ocdepht',ocdepht)
     #kiszámolom minden ponthoz az octree kódokat
     occ=octreecodes(ppoints,ocdepht,maxx,minx,maxy,miny,maxz,minz)
-    #print('maxoccode',np.amax(occ[0]))
-    #print('octree ready')
     #occsorted=occ[occ[:,0].argsort()]
     #ebbe a tommbe gyujtom a darabszamokat. Pont olyan méretű, amekkora octree van, 2**(depth*3) ha depth >8, az baj. Az index az octreekód
     #saját darabszám, szomszéd darabszám
